@@ -14,7 +14,7 @@
 
 ---
 
-I’m a frontend engineer with more than six years of production experience. I’ve shipped for clients in the United States, Switzerland, Germany and Sweden from Prishtina.
+I’m a frontend engineer with more than six years of production experience. I’ve shipped for clients in the United States, Switzerland, Germany and Sweden from Kosovo.
 
 Math Enthusiast
 
