@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Endi Sahiti</h1>
-  <p><b>Senior Frontend Engineer</b></p>
+  <p><b>Senior Product Engineer</b></p>
   <a href="https://www.endisahiti.com">
     <img src="https://img.shields.io/badge/endisahiti.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
   </a>
@@ -14,7 +14,7 @@
 
 ---
 
-I’m a frontend engineer with more than six years of production experience. I’ve shipped for clients in the United States, Switzerland, Germany and Sweden from Kosovo.
+I'm a product engineer in Prishtina, mostly on the frontend. I have more than five years of production experience working with clients in the US, Switzerland, Germany, and Sweden.
 
 Math Enthusiast
 
